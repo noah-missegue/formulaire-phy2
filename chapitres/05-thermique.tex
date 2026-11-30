@@ -1,0 +1,191 @@
+% ============================================================
+%  THERMIQUE
+% ============================================================
+\section{Thermique}
+
+% Petit diagramme P-V : \diagPV{contenu tikz}
+\newcommand{\diagPV}[1]{\schema{
+  \draw[->] (0,0) -- (1.9,0) node[right] {\textcolor{blue}{$V$}};
+  \draw[->] (0,0) -- (0,1.3) node[above] {\textcolor{blue}{$P$}};
+  \node[below left] at (0,0) {O};
+  #1}}
+
+\begin{formules}
+\soustitre{Dilatation thermique}
+\ligne{Linéique}{$\Delta L=L_0\alpha\Delta T$}{m}{$\Delta T$ : variation de température\newline $\alpha$ : coefficient de dilatation linéique}
+\ligne{Surfacique}{$\Delta S=S_0\lambda\Delta T$}{m$^2$}{$\lambda$ : coefficient de dilatation surfacique\newline \hspace*{3em}$\lambda\approx2\alpha$}
+\ligne{Volumique}{$\Delta V=V_0\gamma\Delta T$}{m$^3$}{$\gamma$ : coefficient de dilatation volumique\newline \hspace*{3em}$\gamma\approx3\alpha$}
+
+\soustitre{Calorimétrie}
+\ligne{Conservation de la chaleur (premier principe de la thermodynamique)}{$\Delta U=Q_{ext}$}{J}
+  {$U$ : énergie interne thermique.\newline
+   $\Delta U$ : variation d'énergie interne.\newline
+   $Q_{ext}$ : chaleur échangée avec l'extérieur\newline
+   \hspace*{2em}$Q_{ext}>0$ : reçue\newline
+   \hspace*{2em}$Q_{ext}<0$ : donnée}
+\ligne{Conservation de la chaleur (système isolé)}{$\Delta U=0$}{J}{}
+\ligne{Conservation de la chaleur pour un système formé d'un ensemble de sous-systèmes}
+  {$\begin{gathered}\Delta U_{tot}=Q_{ext}\\ \Sigma\Delta U_i=Q_{ext}\\ \Sigma Q_i=Q_{ext}\end{gathered}$}{J}
+  {$\Delta U_{tot}$ : variation d'énergie interne du système\newline
+   $\Delta U_i$ : variation d'énergie interne de chaque sous-système $i$.\newline
+   $Q_i$ : chaleur échangée par chaque sous-système $i$.}
+\ligne{Capacité thermique}{$\Delta U=Q=C_{th}\Delta T$}{J}{$C_{th}$ : capacité thermique [J/K]}
+\ligne{Capacité thermique massique*}{$\Delta U=Q=mc\Delta T$}{J}
+  {$c$ : capacité thermique massique [J/(kg$\cdot$K)]\newline
+   $C$ : capacité thermique molaire [J/(mol$\cdot$K)]\newline
+   $\Delta T$ : variation de température [K, °C]}
+\ligne{Capacité thermique molaire*}{$\Delta U=Q=nC\Delta T$}{J}{}
+\ligne{Chaleur latente de fusion}{$\Delta U=Q=\pm mL_f$}{J}
+  {$L_f$ : chaleur latente de fusion [J/kg]\newline
+   \hspace*{2em}$+mL_f>0$ : fusion\newline
+   \hspace*{2em}$-mL_{f,v}<0$ : solidification}
+\ligne{Chaleur latente de vaporisation}{$\Delta U=Q=\pm mL_v$}{J}
+  {$L_v$ : chaleur latente de vaporisation [J/kg]\newline
+   \hspace*{2em}$+mL_v>0$ : vaporisation\newline
+   \hspace*{2em}$-mL_v<0$ : liquéfaction}
+\note{* Aussi appelée \emph{chaleur spécifique massique} ou \emph{molaire} (ancienne appellation).}
+
+\soustitre{Gaz parfaits}
+\ligne{Loi des gaz parfaits}{$PV=nRT$}{}
+  {$P$ : pression [Pa]\newline
+   $V$ : volume [m$^3$]\newline
+   $n$ : moles de gaz [mol]\newline
+   $T$ : température [K]\newline
+   $R$ : constante des gaz parfaits [J/(K$\cdot$mol)]\newline
+   \bleu{$\boldsymbol{R=8.314\,462\,618\,153\,24}$}\newline\hspace*{4em}\bleu{$\boldsymbol{\frac{J}{mol\cdot K}}$}}
+\ligne{Masse molaire}{$m=nM$}{kg}{$M$ : masse molaire [kg/mol]}
+\ligne{Masse molaire d'un mélange de gaz}{$M=\dfrac{\sum_jn_jM_j}{\sum_jn_j}$}{$\frac{\text{kg}}{\text{mol}}$}
+  {$j$ : indice du gaz\newline
+   $n_j$ : nombre de moles du gaz $j$\newline
+   $M_j$ : masse molaire du gaz $j$}
+\ligne{Masse volumique d'un G.P.}{$\rho=\dfrac{MP}{RT}$}{kg/m$^3$}{$\rho$ : masse volumique}
+\ligne{Capacité thermique molaire*}
+  {$\begin{gathered}C_v=\dfrac i2R\\ C_p=\dfrac{i+2}2R\\ C_p=C_v+R\end{gathered}$\newline
+   {\scriptsize\textcolor{green!50!black}{$C_p/C_v=\gamma$}}}
+  {$\frac{\text{J}}{\text{mol}\cdot\text{K}}$}
+  {$C_v$ : capacité thermique molaire à volume constant\newline
+   $C_p$ : capacité thermique molaire à pression constante\newline
+   $i$ : degré de liberté des molécules de gaz
+   \textcolor{green!50!black}{(choix $i$ : fonction du nbre atomes gaz)}\newline
+   \hspace*{2em}\bleu{$\boldsymbol{i=3}$ \textbf{monoatomique}}\newline
+   \hspace*{2em}\bleu{$\boldsymbol{i=5}$ \textbf{diatomique}}\newline
+   \hspace*{2em}\bleu{$\boldsymbol{i=6}$ \textbf{triatomique ou plus}}}
+\ligne{Capacité thermique massique*}
+  {$\begin{gathered}c_v=\dfrac i{2M}R\\ c_p=\dfrac{i+2}{2M}R\\ c_{v,p}=\dfrac{C_{v,p}}M\end{gathered}$}
+  {$\frac{\text{J}}{\text{kg}\cdot\text{K}}$}
+  {$c_v$ : capacité thermique massique à volume constant\newline
+   $c_p$ : capacité thermique massique à pression constante\newline
+   $M$ : masse molaire du gaz \textcolor{green!50!black}{(CRM = g/mol)}}
+\ligne{Exposant adiabatique}{$\gamma=\dfrac{i+2}i$}{}
+  {\hspace*{2em}\bleu{$\boldsymbol{\gamma=5/3}$ \textbf{monoatomique}}\newline
+   \hspace*{2em}\bleu{$\boldsymbol{\gamma=7/5}$ \textbf{diatomique}}\newline
+   \hspace*{2em}\bleu{$\boldsymbol{\gamma=4/3}$ \textbf{triatomique ou plus}}}
+\ligne{Energie interne}{$U=nC_vT$}{J}{}
+\ligne{Premier principe de thermodynamique}{$\Delta U=Q+W$}{J}{$Q,W>0$ : entrant\newline $Q,W<0$ : sortant}
+\ligne{Travail d'un gaz}{$W_{1\to2}=-\displaystyle\int_1^2P\,dV$}{J}{$W_{1\to2}>0$ : reçu\newline $W_{1\to2}<0$ : perdu ou donné}
+\note{* Pour les solides et les liquides $c_v=c_p$ ; approximation de volume constant.}
+\lignepleine{Masse molaire $=$ masse atomique de l'élément $=M$ [g/mol]\newline
+  $M=$ masse molaire $=$ masse atomique $=$ nbre d'atomes (nbre stœchiométrique) $\cdot$ masse atomique}
+\ligne{Relation stœchiométrique}
+  {$\begin{gathered}aA+bB\to cC+dD\\ \Rightarrow\ \tfrac{n(A)}a=\tfrac{n(B)}b=\tfrac{n(C)}c=\tfrac{n(D)}d\end{gathered}$}{}{}
+
+\soustitre{Cycles -- Processus élémentaires}
+\ligne{Isobare\newline($P=cte$)}
+  {$\begin{aligned}&W_{AB}=-P(V_B-V_A)\\ &Q_{AB}=nC_p(T_B-T_A)\\ &\Delta U_{AB}=nC_v(T_B-T_A)\end{aligned}$}{J}
+  {\diagPV{
+     \draw[->, red, thick] (0.4,0.8) -- (1.5,0.8);
+     \fill (0.4,0.8) circle (1pt) node[above] {A}; \fill (1.5,0.8) circle (1pt) node[above] {B};
+     \draw[dotted] (0,0.8) node[left] {$P$} -- (0.4,0.8);
+     \draw[dotted] (0.4,0) node[below] {\textcolor{blue}{$V_A$}} -- (0.4,0.8);
+     \draw[dotted] (1.5,0) node[below] {\textcolor{blue}{$V_B$}} -- (1.5,0.8);}}
+\ligne{Isochore\newline($V=cte$)}
+  {$\begin{aligned}&W_{AB}=0\\ &Q_{AB}=nC_v(T_B-T_A)\\ &\Delta U_{AB}=Q_{AB}\end{aligned}$}{J}
+  {\diagPV{
+     \draw[->, red, thick] (0.9,0.35) -- (0.9,1.05);
+     \fill (0.9,0.35) circle (1pt) node[right] {A}; \fill (0.9,1.05) circle (1pt) node[right] {B};
+     \draw[dotted] (0,1.05) node[left] {\textcolor{red}{$P_B$}} -- (0.9,1.05);
+     \draw[dotted] (0,0.35) node[left] {\textcolor{red}{$P_A$}} -- (0.9,0.35);
+     \draw[dotted] (0.9,0) node[below] {\textcolor{blue}{$V$}} -- (0.9,0.35);}}
+\ligne{Isotherme\newline($T=cte$)}
+  {$\begin{aligned}&W_{AB}=-nRT_A\ln\frac{V_B}{V_A}\\ &Q_{AB}=-W_{AB}\\ &\Delta U_{AB}=0\end{aligned}$}{J}
+  {\diagPV{
+     \draw[<-, red, thick] (0.4,1.05) .. controls (0.6,0.55) and (1.0,0.4) .. (1.6,0.35);
+     \fill (0.4,1.05) circle (1pt) node[right] {B}; \fill (1.6,0.35) circle (1pt) node[above] {A};
+     \node[red] at (1.4,1.1) {$T_A=T_B$};
+     \draw[dotted] (0,1.05) node[left] {\textcolor{red}{$P_B$}} -- (0.4,1.05);
+     \draw[dotted] (0,0.35) node[left] {\textcolor{red}{$P_A$}} -- (1.6,0.35);
+     \draw[dotted] (0.4,0) node[below] {\textcolor{blue}{$V_B$}} -- (0.4,1.05);
+     \draw[dotted] (1.6,0) node[below] {\textcolor{blue}{$V_A$}} -- (1.6,0.35);}}
+\ligne{Adiabatique\newline($Q=0$)}
+  {$\begin{aligned}&PV^\gamma=cte\\ &W_{AB}=\frac{P_BV_B-P_AV_A}{\gamma-1}\\ &Q_{AB}=0\\ &\Delta U_{AB}=W_{AB}\end{aligned}$}{J}
+  {\diagPV{
+     \draw[->, red, thick] (0.4,1.05) .. controls (0.6,0.45) and (1.0,0.3) .. (1.6,0.25);
+     \fill (0.4,1.05) circle (1pt) node[right] {A}; \fill (1.6,0.25) circle (1pt) node[above] {B};
+     \node[red] at (1.4,1.1) {$Q=0$};
+     \draw[dotted] (0,1.05) node[left] {\textcolor{red}{$P_A$}} -- (0.4,1.05);
+     \draw[dotted] (0,0.25) node[left] {\textcolor{red}{$P_B$}} -- (1.6,0.25);
+     \draw[dotted] (0.4,0) node[below] {\textcolor{blue}{$V_A$}} -- (0.4,1.05);
+     \draw[dotted] (1.6,0) node[below] {\textcolor{blue}{$V_B$}} -- (1.6,0.25);}}
+
+\soustitre{Cycles thermodynamiques}
+\ligne{Rendement* effectif d'un moteur thermique}{$\eta_e=\dfrac{W_u}{Q_{ch}}$}{-}
+  {$W_u$ : travail utile donné par le gaz.\newline $Q_{ch}$ : chaleur de la source chaude reçue par le gaz.}
+\ligne{Rendement* de Carnot}{$\eta_c=1-\dfrac{T_{fr}}{T_{ch}}$}{-}
+  {$T_{fr}$ : température de la source froide.\newline $T_{ch}$ : température de la source chaude.}
+\ligne{Rendement* thermodynamique}{$\eta=\dfrac{\eta_e}{\eta_c}$}{-}{}
+\ligne{Principe de conservation}
+  {$\begin{gathered}Q_{ch}+W_u+Q_{fr}=0\\ \text{ou}\\ Q_{ch}=|W_u|+|Q_{fr}|\end{gathered}$}{J}
+  {\schema{
+     \draw (-0.4,1.05) rectangle (0.4,1.35); \node at (0,1.2) {$T_{ch}$};
+     \draw (0,0.55) circle (0.2); \node at (0,0.55) {M};
+     \draw (-0.4,-0.25) rectangle (0.4,0.05); \node at (0,-0.1) {$T_{fr}$};
+     \draw[->] (0,1.05) -- (0,0.75) node[pos=0.5, right] {$Q_{ch}$};
+     \draw[->] (0,0.35) -- (0,0.05) node[pos=0.5, right] {$Q_{fr}$};
+     \draw[->] (0.2,0.55) -- (0.75,0.55) node[above] {$W_u$};}}
+\note{* Le rendement est aussi appelé « efficacité » en thermodynamique.}
+\ligne{Cycle thermodynamique}{\empile{sens horaire $=$ cycle moteur\\ sens antihoraire $=$ cycle frigo}}{}{}
+\ligne{}{$W_u=Q_{ch}-Q_{fr}$}{J}{}
+
+\soustitre{Echange de chaleur}
+\lignecouleur{Conduction}{Loi de Fourier locale :\newline $\vec j_Q=-\lambda\vec\nabla T$}{W/m$^2$}
+  {$\vec j_Q$ : vecteur densité de flux thermique [W/m$^2$]\newline
+   $\vec\nabla T$ : gradient de température [K/m]}
+\ligne{}{Loi de Fourier scalaire :\newline $\dot Q=\lambda\dfrac Sl\Delta T$}{W}
+  {$\lambda$ : conductivité thermique [W/(m$\cdot$K)]\newline
+   $S$ : section [m$^2$]\newline
+   $l$ : longueur [m]}
+\ligne{Convection}{$\dot Q=h_cS_e\Delta T$}{W}
+  {$R_{th}$ : Résistance thermique [K/W]\newline
+   $\Delta T$ : \underline{chute} de température [K, °C]\newline
+   \hspace*{2em}$\Delta T=T_1-T_2$\quad$(T_1>T_2)$\newline
+   $h_c$ : coefficient d'échange [W/(m$^2\cdot$K)]\newline
+   $S_e$ : surface d'échange [m$^2$]}
+\ligne{Résistance thermique}
+  {Loi générale :\newline
+   $\dot Q=\dfrac{\Delta T}{R_{th}}$\newline
+   $R_{th}=\dfrac{\Delta T}{\dot Q}$\newline
+   Conduction :\newline
+   $R_{th}=\dfrac l{\lambda S}$\newline
+   Convection :\newline
+   $R_{th}=\dfrac1{h_cS_e}$}
+  {\empile{W\\[30pt] K/W}}
+  {}
+\ligne{Rayonnement}
+  {$\dot Q=e\sigma ST^4$\newline
+   \fcolorbox{red}{white}{$Q=\sigma S(T_1^4-T_2^4)$}}
+  {W}
+  {$e$ : facteur d'émissivité [1]\newline
+   $S$ : surface [m$^2$]\newline
+   $T$ : température du corps rayonnant [K]\newline
+   $\sigma$ : constante de Stefan-Boltzmann [W/(m$^2\cdot$K$^4$)]\newline
+   \bleu{$\boldsymbol{\sigma=5.670374419\times10^{-8}}$}\newline\hspace*{4em}\bleu{$\boldsymbol{\frac{W}{m^2\cdot K^4}}$}}
+\ligne{Absorption}{$\dot Q_a=\varepsilon\cdot\dot Q_i$}{W}{}
+\ligne{Réflexion}{$\dot Q_r=(1-\varepsilon)\dot Q_i$}{W}{}
+\ligne{Flux thermique stationnaire}{$\dot Q=\dfrac Q{\Delta t}$}{W}{}
+\ligne{Résistance série}{$R_{tot}=\Sigma R_i$}{K/W}{}
+\ligne{Résistance parallèle}{$\dfrac1{R_{tot}}=\Sigma\dfrac1{R_i}$}{W/K}{}
+\ligne{Diffusivité thermique}{$D=\dfrac\lambda{\rho\cdot c}$}{$\frac{\text{m}^2}{\text{s}}$}{}
+\ligne{Rappel : flux de chaleur à travers un cylindre}{$\dot Q=\dfrac{\lambda\cdot2\pi L}{\ln\frac{r_2}{r_1}}\Delta T$}{W}
+  {Avec $L$ la longueur du cylindre, $r_1$ et $r_2$ les rayons intérieurs et extérieurs respectivement.}
+\ligne{}{$R_{th,tot}=R_{th,tot\ convection}+R_{th,tot\ conduction}$}{K/W}{}
+\end{formules}

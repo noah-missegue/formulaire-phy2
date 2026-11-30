@@ -1,0 +1,102 @@
+% ============================================================
+%  DYNAMIQUE DU POINT MATÉRIEL
+% ============================================================
+\section{Dynamique du point matériel}
+
+\begin{formules}
+\soustitre{Principes}
+\ligne{Quantité de mouvement}{$\vec p=m\vec v$}{$\frac{\text{kg}\cdot\text{m}}{\text{s}}$}{$m$ : masse du système [kg]\newline $\vec v$ : vitesse du système [m/s]}
+\ligne{Premier principe (système isolé)}{$\begin{gathered}\vec p=\overrightarrow{cte}\\ \text{ou}\\ \overrightarrow{\Delta p}=\vec 0\end{gathered}$}{$\frac{\text{kg}\cdot\text{m}}{\text{s}}$}{}
+\ligne{Second principe}{$\begin{gathered}\Sigma\vec F_{ext}=\dfrac{\Delta\vec p}{\Delta t}\\ \Sigma\vec F_{ext}=m\vec a\end{gathered}$}{N}{$\vec F_{ext}$ : forces extérieures au système}
+\ligne{Troisième principe (action-réaction)}{$\vec F_{A\to B}=-\vec F_{B\to A}$}{N}{$\vec F_{A\to B}$ : force exercée par le système A sur le système B\newline $\vec F_{B\to A}$ : force exercée par le système B sur le système A}
+
+\ligne{Angle de pente en \%}{$\theta=\arctan\left(\dfrac{\text{pente}}{100}\right)$}{}{}
+
+\soustitre{Forces conservatives}
+\ligne{Loi de gravitation universelle}
+  {$\begin{gathered}\text{Scalaire :}\\ F_{12}=G\dfrac{m_1m_2}{r_{12}^2}\\[4pt]
+    \text{Vectorielle :}\\ \vec F_{12}=-G\dfrac{m_1m_2}{r_{12}^2}\dfrac{\vec r_{12}}{r_{12}}\\[4pt]
+    \vec F_{12}=-G\dfrac{m_1m_2}{r_{12}^3}\vec r_{12}\end{gathered}$}
+  {N}
+  {\schema{
+     \fill (0,0) circle (1.5pt) node[below] {$m_1$};
+     \fill (2.0,0.5) circle (1.5pt) node[above] {$m_2$};
+     \draw[->, thick, red] (2.0,0.5) -- (1.3,0.325) node[above] {$\vec F_{12}$};
+     \draw[->, thick, red] (0,0) -- (0.7,0.175) node[above] {$\vec F_{21}$};
+     \draw[->, thick, blue] (0.15,-0.1) -- (1.9,0.34) node[pos=0.6, below] {$\vec r_{12}$};}
+   $m_1,m_2$ : masses des corps [kg]\newline
+   $\vec F_{12}$ : force exercée par $m_1$ sur $m_2$ [N]\newline
+   $\vec F_{21}$ : force exercée par $m_2$ sur $m_1$ [N]\newline
+   \hspace*{1.2em}$\vec F_{12}=-\vec F_{21}$\newline
+   $\vec r_{12}$ : vecteur position entre les centres de masses [m]\newline
+   $\frac{\vec r_{12}}{r_{12}}$ : vecteur unitaire\newline
+   $G$ : constante de gravitation universelle\newline
+   {\scriptsize\bleu{$\boldsymbol{G=6.67430(15)\times10^{-11}}$}}\newline\hspace*{4em}\bleu{$\boldsymbol{\frac{N\cdot m^2}{kg^2}}$}}
+\ligne{Poids}{$\vec P=m\vec g$}{N}{$m$ : masse du système [kg]\newline $\vec g$ : accélération de pesanteur [m/s$^2$]\newline Valeur normalisée :\newline \hspace*{1.2em}\bleu{$\boldsymbol{g=9.80665\ \mathrm{m/s^2}}$}}
+\ligne{Force de rappel d'un ressort}
+  {$\begin{gathered}\text{Scalaire :}\\ F=k(l-l_0)\\[3pt] \text{Vectorielle :}\\ \vec F=-k\vec d\end{gathered}$}
+  {N}
+  {$k$ : constante élastique ou de rappel $\left[\frac{\text{N}}{\text{m}}\right]$\newline
+   $l_0$ : longueur du ressort au repos [m]\newline
+   $l$ : longueur du ressort déformé [m]\newline
+   $\vec d$ : vecteur déformation [m] $d=l-l_0$}
+
+\soustitre{Forces non conservatives}
+\ligne{Force de réaction normale du support}{$\vec N$}{N}{$\vec N$ perpendiculaire au plan du support}
+\ligne{Force de frottement sec dynamique}
+  {$\begin{gathered}\text{Scalaire :}\\ F=\mu_dN\\[3pt] \text{Vectorielle :}\\ \vec F=-\mu_dN\dfrac{\vec v}{v}\end{gathered}$}
+  {N}
+  {$\mu_d$ : coefficient de frottement dynamique [1]\newline
+   $\mu_s$ : coefficient de frottement statique [1]\newline
+   $N$ : module de la force de réaction normale au plan du support [N]}
+\ligne{Force de frottement sec statique}
+  {$\begin{gathered}\text{Scalaire :}\\ F\le\mu_sN\\[3pt] \text{Vectorielle :}\\ \vec F=-\vec F_{R\,plan}\end{gathered}$}
+  {N}
+  {$F$ : module de la force de frottement tangente au support [N]\newline
+   $\frac{\vec v}{v}$ : vecteur unitaire de déplacement [1]\newline
+   $\vec F_{R\,plan}$ : résultante des autres forces projetées sur le plan du support [N]}
+\ligne{Traction d'une corde}{$\vec T$}{N}{$\vec T$ colinéaire à l'axe de la corde}
+\ligne{Action extérieure}{$\vec F$}{N}{$\vec F$ selon la nature de l'action}
+\ligne{Poussée d'Archimède}{$\vec F_A=-\rho V_{im}\vec g$}{N}{$\rho$ : masse volumique du fluide (liquide ou gaz) déplacé [kg/m$^3$]\newline $V_{im}$ : volume de fluide déplacé [m$^3$]}
+
+\soustitre{Conditions particulières}
+\ligne{Condition de décrochage}{$F=\mu_sN$}{N}{Limite du frottement statique}
+\ligne{Condition de décollement}{$N=0$}{N}{Perte de contact avec le support}
+
+\soustitre{Définition complémentaire}
+\ligne{Poids apparent}{$N=m_ag$}{N}{Force normale mesurée par une balance\newline $m_a$ : masse apparente}
+
+\soustitre{Energie-puissance}
+\ligne{Travail d'une force}{$W_{1,2}=\displaystyle\int_1^2\vec F\cdot d\vec r$}{J}{$d\vec r$ : élément de déplacement de la position 1 à la position 2 [m]}
+\ligne{Travail d'une force constante sur une trajectoire rectiligne}{$W=\vec F\cdot\vec d=Fd\cos\alpha$}{J}{$\alpha$ : angle entre $\vec F$ et $\vec d$ [rad]}
+\ligne{Puissance d'une force constante}{$P=\vec F\cdot\vec v=Fv\cos\alpha$}{W}{$\alpha$ : angle entre $\vec F$ et $\vec v$ [rad]}
+\ligne{Energie cinétique de translation}{$E_C=\dfrac12mv^2$}{J}{\bleu{$1\,\text{eV}=1{,}602\cdot10^{-19}$ J}}
+\ligne{Energie potentielle de pesanteur}{$E_p=mgh$}{J}{$h$ : hauteur par rapport à une référence [m]}
+\ligne{Energie potentielle d'un ressort / élastique}{$E_P=\dfrac12k(l-l_0)^2$}{J}{$k$ : constante élastique de rappel $\left[\frac{\text{N}}{\text{m}}\right]$\newline $l_0$ : longueur au repos [m]\newline $l$ : longueur du ressort [m]}
+\ligne{Energie mécanique totale}{$E_m=E_c+E_p$}{J}{}
+\ligne{Variation d'énergie mécanique totale}{$\Delta E_m=\Sigma\,W_{FNC}$}{J}{$W_{FNC}$ : travail des forces non-conservatives\newline $W>0$ : travail reçu par le système\newline $W<0$ : travail donné par le système}
+\ligne{Conservation de l'énergie mécanique totale (système isolé)}{$\Delta E_m=0$}{J}{}
+
+\soustitre{Collision}
+\soustitre{Chocs}
+\ligne{Cas général}{$\begin{gathered}\overrightarrow{\Delta p}=\vec 0\\ \text{ou}\\ \vec p_i=\vec p_f\end{gathered}$}{$\frac{\text{kg}\cdot\text{m}}{\text{s}}$}{Système : les objets en collision\newline $\vec p_i$ : quantité de mouvement initiale avant le choc\newline $\vec p_f$ : quantité de mouvement finale après le choc}
+\ligne{Cas particulier : choc élastique}{$\Delta E_c=0$}{J}{}
+\ligne{Impulsion}{$\vec J=\vec p_f-\vec p_i$}{$\frac{\text{kg}\cdot\text{m}}{\text{s}}$}{}
+\ligne{Force moyenne d'une impulsion}{$\vec F_m=\dfrac{\vec p_f-\vec p_i}{\Delta t}$}{N}{$\Delta t$ : durée de l'impulsion [s]}
+
+\soustitre{Collisions inélastiques}
+\ligne{Quantité de mouvement totale}{$m_1\vec v_1+m_2\vec v_2=m_1\vec v_1\,'+m_2\vec v_2\,'$}{}{}
+\ligne{Energie cinétique initiale}{$E_{c,i}=\dfrac12m_1v_1^2+\dfrac12m_2v_2^2$}{J}{}
+\ligne{Energie cinétique finale}{$E_{c,f}=\dfrac12m_1v_1'^2+\dfrac12m_2v_2'^2$}{J}{}
+\ligne{Bilan}{$\Delta E_c=E_{c,f}-E_{c,i}\neq0$}{J}{}
+
+\soustitre{Collisions élastiques}
+\ligne{Choc élastique}{$\overrightarrow{\Delta p}=\vec 0$\quad et\quad $\Delta E_c=0$}{}{}
+\ligne{Impulsion}{$\overrightarrow{\Delta p}=m(\vec v\,'-\vec v)=\vec F_m\,\Delta t$}{$\frac{\text{kg}\cdot\text{m}}{\text{s}}$}{}
+
+\soustitre{Travail, énergie, puissance}
+\ligne{Théorème énergie cinétique}{$W(F_{ext})=E_{c,f}-E_{c,i}=\Delta E_c$}{J}{}
+\ligne{Principe de conservation de l'énergie mécanique}{$\Sigma W_{FNC}=0\ \Rightarrow\ \Delta E_m=0$}{J}{}
+\ligne{Accélération en nombre de $g$}{$a/g$}{}{}
+\ligne{Puissance (moteur)}{$P=F\cdot d\cdot\omega$}{W}{$F$ : force\newline $\omega$ : vitesse angulaire\newline $d$ : bras de levier}
+\end{formules}

@@ -1,0 +1,62 @@
+% ============================================================
+%  CINÉMATIQUE
+% ============================================================
+\section{Cinématique}
+
+\begin{formules}
+\ligne{Vecteur position}{$\vec r=\begin{pmatrix}x\\y\\z\end{pmatrix}$}{m}{$x,y,z$ : coordonnées cartésiennes}
+\ligne{Vitesse instantanée}{$\vec v=\dfrac{d\vec r}{dt}=\dot{\vec r}$}{$\frac{\text{m}}{\text{s}}$}{$\vec r$ : vecteur position\newline $\vec v$ : vecteur vitesse\newline $t$ : temps}
+\ligne{Vitesse moyenne}{$\bar v=\dfrac{\Delta\vec r}{\Delta t}$}{}{$\Delta$ : fonction différentielle \underline{final $-$ initial}}
+\ligne{Accélération instantanée}{$\vec a=\dfrac{d\vec v}{dt}=\ddot{\vec r}$}{$\frac{\text{m}}{\text{s}^2}$}{$\vec a$ : vecteur accélération}
+\ligne{Vitesse angulaire}{$\omega=\dfrac{d\theta}{dt}$}{$\frac{\text{rad}}{\text{s}}$}{$\theta$ : coordonnée angulaire [rad]}
+
+\soustitre{Mouvements particuliers}
+\ligne{MRU\newline Mouvement rectiligne uniforme}
+  {$\begin{gathered}v=cte\\ x(t)=vt+x_0\end{gathered}$}
+  {\empile{m/s\\ m}}
+  {Mouvement sur un axe $Ox$\newline $v_0,x_0$ : conditions initiales}
+\ligne{MRUA\newline Mouvement rectiligne uniformément accéléré}
+  {$\begin{gathered}a=cte\\ v(t)=at+v_0\\ x(t)=\tfrac12at^2+v_0t+x_0\end{gathered}$}
+  {\empile{m/s$^2$\\ m/s\\ m}}
+  {Mouvement sur un axe $Ox$\newline $v_0,x_0$ : conditions initiales}
+\ligne{MUA\newline Mouvement uniformément accéléré}
+  {$\begin{gathered}\vec a=\overrightarrow{cte}\\ \vec v(t)=\vec at+\vec v_0\\ \vec r(t)=\tfrac12\vec at^2+\vec v_0t+\vec r_0\end{gathered}$}
+  {\empile{m/s$^2$\\ m/s\\ m}}
+  {$\vec r_0,\vec v_0$ : conditions initiales}
+
+\soustitre{Mouvements circulaires}
+\ligne{MC\newline Mouvement circulaire}
+  {$\begin{gathered}\text{Vitesse tangentielle :}\\ v_T=R\omega\\[3pt]
+    \text{Accélération tangentielle :}\\ a_T=\dot v_T\\[3pt]
+    \text{Accélération normale centripète :}\\ a_N=\dfrac{{v_T}^2}{R}=R\omega^2\end{gathered}$}
+  {\empile{m/s\\[18pt] m/s$^2$\\[18pt] m/s$^2$}}
+  {$R$ : rayon de courbure
+   \schema{
+     \draw[blue, dashed] (0,0) ++(100:1.6) arc (100:20:1.6);
+     \coordinate (C) at (0,0); \coordinate (P) at (50:1.6);
+     \fill (C) circle (0.8pt);
+     \draw[gray] (C) -- node[left, black] {\normalsize$R$} (P);
+     \draw[->, thick, orange] (P) -- ++(140:0.75) node[above] {$\vec v_T$};
+     \draw[->, thick, green!60!black] (P) -- ++(140:0.4) node[left] {$\vec a_T$};
+     \draw[->, thick, green!60!black] (P) -- (50:0.95) node[right] {$\vec a_N$};
+     \draw[->, very thick, green!30!black] (P) -- ++(200:0.75) node[below left] {$\vec a$};
+     \fill (P) circle (1pt);}
+   $\vec a=\vec a_T+\vec a_N$ : accélération résultante}
+\ligne{MCU\newline Mouvement circulaire uniforme}
+  {$\begin{gathered}\omega=cte\\ \theta(t)=\omega t+\theta_0\end{gathered}$}
+  {\empile{$\frac{\text{rad}}{\text{s}}$\\ rad}}
+  {$v_T,\omega,a_N$ : modules constants ($a_T=0$)\newline $\theta_0$ : condition initiale
+   \schema{
+     \draw[->] (-0.2,0) -- (1.6,0) node[right] {$x$};
+     \draw[->] (0,-0.2) -- (0,1.5) node[above] {$y$};
+     \draw[blue, dashed] (1.2,0) arc (0:100:1.2);
+     \node[below left] at (0,0) {O};
+     \draw[gray] (0,0) -- node[above left] {$R$} (55:1.2);
+     \draw[->, thick, orange] (55:1.2) -- ++(145:0.55) node[above] {$\vec v_T$};
+     \draw[->, thick, green!50!black] (55:1.2) -- (55:0.75) node[left] {$\vec a_N$};
+     \draw[purple, ->] (0.5,0) arc (0:55:0.5) node[pos=0.6, right] {$\theta(t)$};}}
+\ligne{MCUA\newline Mouvement circulaire uniformément accéléré}
+  {$\begin{gathered}\dot\omega=cte\\ \omega(t)=\dot\omega t+\omega_0\\ \theta(t)=\tfrac12\dot\omega t^2+\omega_0t+\theta_0\end{gathered}$}
+  {\empile{$\frac{\text{rad}}{\text{s}^2}$\\ $\frac{\text{rad}}{\text{s}}$\\ rad}}
+  {$\omega_0$, $\theta_0$ : conditions initiales}
+\end{formules}

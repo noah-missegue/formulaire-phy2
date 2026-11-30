@@ -1,0 +1,23 @@
+% ============================================================
+%  DIVERS
+% ============================================================
+\section{Divers}
+
+\begin{formules}
+\soustitre{Débit}
+\lignecouleur{Loi générale}{$D=\displaystyle\int_S\vec v\cdot d\vec S$}{}
+  {\schema{
+     \fill[violet!15] (0,-0.45) rectangle (1.8,0.45);
+     \draw[violet] (0,0.45) -- (1.8,0.45) (0,-0.45) -- (1.8,-0.45);
+     \draw[violet, fill=violet!25] (0,0) ellipse (0.15 and 0.45);
+     \draw[violet] (1.8,0) ellipse (0.15 and 0.45);
+     \node at (0.9,0) {$V$};
+     \node at (-0.3,0.5) {$S$};
+     \draw[->, thick] (0.6,0.65) -- (1.3,0.65) node[right] {$\vec v$};
+     \draw[<->, dashed] (0,-0.6) -- node[below] {$v\cdot t$} (1.8,-0.6);}}
+\ligne{Champ vectoriel constant}{$D=\vec v\displaystyle\int_S d\vec S$}{m$^3$/s}
+  {$\vec v$ : vitesse du fluide [m/s]\newline
+   $S$ : surface traversée par le fluide [m$^2$]}
+\ligne{Champ vectoriel constant et surface normale à $\vec v$.}{$D=vS$}{}
+  {$V=S\cdot v\cdot t$ : volume de fluide traversant la surface $S$ en un temps $t$ [m$^3$]}
+\end{formules}
